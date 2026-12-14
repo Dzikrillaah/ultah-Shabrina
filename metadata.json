@@ -1,0 +1,6 @@
+{
+  "name": "Hari Istimewa — Website Ucapan Ulang Tahun Interaktif",
+  "description": "Website ucapan ulang tahun personal dengan animasi perayaan, pesan yang dapat dikustomisasi, musik latar emosional, dan galeri foto interaktif.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
